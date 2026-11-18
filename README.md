@@ -1,12 +1,10 @@
 # 当前交付：嵌入式论文工作台
 
-源码提交：`1819deea2c5a50d56efbc746d22787a9e03ba41c`。
+源码提交：`87c01e34bb252288159d016e1e3ecfa2117b6e7d`。
 
-下载 [当前源码ZIP](embedded-thesis-workbench-1819deea2c5a.zip)，解压后进入 `workbench/`；下面的文件路径均相对于该目录。当前包含76个源码文件和生成清单。最新迭代内容可直接查看 [CHANGELOG.md](CHANGELOG.md)。
+下载[当前源码ZIP](embedded-thesis-workbench-87c01e34bb25.zip)，解压进入 `workbench/`。包含86个当前源码文件及生成清单，SHA256见[当前校验文件](SHA256SUMS-87c01e34bb25.txt)。阶段修改见[CHANGELOG.md](CHANGELOG.md)。旧源码包保留作历史交付，不是当前版本。
 
-解包后101项自动测试通过。包含实操README、单日志、研究机制边界修正及三个当前写作示例。无私人论文原稿、私人评读摘要或第三方论文全文。
-
-这是通过已登录浏览器上传的源码备份，不是原生 Git 历史推送。旧版本真实历史保留在云端本地Git中并通过bundle恢复验证，未上传完整历史，因为其中包含超出当前分享范围的去标识化私人评读记录。GitHub文件历史记录这次交付，不代表全部本地迭代。旧4d8847e快照保留作早期交付，不是当前版本。
+本次同步覆盖近期研究设计、结构修订、摘要压缩及未完成异步实现写作案例，记录本项目每次阶段性迭代上传要求，并补齐自动测试依赖的合成PDF夹具。自动测试检查工具及固定样例，不认证真实论文或工程。源码快照不含完整本地Git历史；先前环境回退造成的旧历史缺口未恢复。此包不包含私人论文原稿、私人评读摘要或第三方论文全文。完整旧Git历史不在本次分享范围内。
 
 ---
 
@@ -86,11 +84,25 @@ python skills/embedded-thesis-workbench/scripts/validate_record.py skills/embedd
 - 公开littlefs工程的研究设计短章（包内 `docs/examples/public-research-chapter.md`）
 - 正文之外的研究启动与章节安排（包内 `docs/examples/research-writing-handoff.md`）
 - 采集与DMA合成案例的方法及讨论预案（包内 `docs/examples/acquisition-design.md`）
+- 从未运行采集工程到可预测交付研究的全章方案（包内 `docs/examples/predictable-delivery-plan.md`）
+- 温漂补偿结果反向时的全篇论证与最小补证（包内 `docs/examples/calibration-contradiction-plan.md`）
+- 自拟评分、缺失证据与学校标准的分离评审（包内 `docs/examples/scoring-evidence-review.md`）
+- 早期Markdown草稿的具体图表规划与版式评分边界（包内 `docs/examples/markdown-review-plan.md`）
+- 接入已有论文工作区后仅续写指定小节（包内 `docs/examples/existing-workspace-continuation.md`）
+- 设计章节的去模板化表达与保义修订（包内 `docs/examples/natural-expression-design.md`）
+- 已确认但未实现设计的条件性论证与简短交接（包内 `docs/examples/unimplemented-design-contract.md`）
+- 内容错位与详略失衡整节的结构实改（包内 `docs/examples/section-structure-revision.md`）
 
-这些是当前保留的写作示例，不是实验结果；旧稿和评语从Git历史读取，不另设版本文件。
+这些是当前保留的写作示例，不是实验结果；已有 Git 对象中的旧稿和评语可从历史读取，不另设版本文件。部分原始对象在环境回退后缺失，不能保证所有旧稿可恢复。
 
 ## 版本与边界
 
-工作树只保留当前文件；旧方案、逐轮评审和测试执行日志通过本地 Git 历史恢复，不为每个版本新增日志目录。`tests/fixtures` 中保留自动测试真正依赖的固定合成输入和期望输出，不是迭代日志。
+工作树只保留当前文件；后续改动用本地 Git 追溯，不为每个版本新增日志目录。2026 年 11 月 16 日环境回退后，部分较新提交与备份尚未找回；当前源码已从交付快照恢复，但这不恢复丢失的中间稿、评语或完整历史。可恢复范围及原操作记录见 迭代日志（包内 `CHANGELOG.md#历史恢复原操作记录当前存在对象缺失`）。`tests/fixtures` 中保留自动测试真正依赖的固定合成输入和期望输出，不是迭代日志。
 
 历史远端交付是无 `.git` 的源码ZIP，不能代替Git历史。源码包是否已上传、最新包名和Git历史备份位置，以仓库根目录交付说明及校验文件为准；不要把本地提交或打包成功当成上传成功。真实项目/设备实验、原生宿主自动发现与调用、作者或导师验收仍未完成。
+
+## 本项目阶段性备份
+
+2026年11月18日，项目所有者要求每次阶段性迭代都上传至原私有仓库 `chenhaichao1231/embedded-thesis-skills`，避免仅留云端本地。每个可交付阶段先验证、检查发布范围并本地提交，再上传当前源码及校验清单；以远端可读内容回验后才报告上传完成。保留远端已有内容，不覆盖用户的新改动，不上传私人论文、私人评读摘要或无关文件。旧完整Git历史不在源码快照的分享范围内；若上传失败，明确报告阻碍，不能把本地打包当作完成。
+
+此要求仅适用于本项目，不授予技能运行时上传作者工程或论文的权限。
