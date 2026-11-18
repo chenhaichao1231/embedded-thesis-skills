@@ -1,10 +1,10 @@
 # 当前交付：嵌入式论文工作台
 
-源码提交：`87c01e34bb252288159d016e1e3ecfa2117b6e7d`。
+源码提交：`08cb7c85e1b9023cda3cece5fec1732c7e9d1deb`。
 
-下载[当前源码ZIP](embedded-thesis-workbench-87c01e34bb25.zip)，解压进入 `workbench/`。包含86个当前源码文件及生成清单，SHA256见[当前校验文件](SHA256SUMS-87c01e34bb25.txt)。阶段修改见[CHANGELOG.md](CHANGELOG.md)。旧源码包保留作历史交付，不是当前版本。
+下载[当前源码ZIP](embedded-thesis-workbench-08cb7c85e1b9.zip)，解压进入 `workbench/`。包含87个当前源码文件及生成清单，SHA256见[当前校验文件](SHA256SUMS-08cb7c85e1b9.txt)。阶段修改见[CHANGELOG.md](CHANGELOG.md)。旧源码包保留作历史交付，不是当前版本。
 
-本次同步覆盖近期研究设计、结构修订、摘要压缩及未完成异步实现写作案例，记录本项目每次阶段性迭代上传要求，并补齐自动测试依赖的合成PDF夹具。自动测试检查工具及固定样例，不认证真实论文或工程。源码快照不含完整本地Git历史；先前环境回退造成的旧历史缺口未恢复。此包不包含私人论文原稿、私人评读摘要或第三方论文全文。完整旧Git历史不在本次分享范围内。
+本阶段补做已填充合成工作区的非破坏记录迁移与实际续写，保留证据编号、人工决定、已解决审查及原正文边界。模型评读和结构校验不能证明真实项目验收；没有新增通用自动迁移器。源码快照不含完整本地Git历史；先前环境回退造成的旧历史缺口未恢复。不含私人论文原稿、私人评读摘要或第三方论文全文。
 
 ---
 
@@ -92,6 +92,8 @@ python skills/embedded-thesis-workbench/scripts/validate_record.py skills/embedd
 - 设计章节的去模板化表达与保义修订（包内 `docs/examples/natural-expression-design.md`）
 - 已确认但未实现设计的条件性论证与简短交接（包内 `docs/examples/unimplemented-design-contract.md`）
 - 内容错位与详略失衡整节的结构实改（包内 `docs/examples/section-structure-revision.md`）
+
+- 已填充工作区的非破坏迁移与实际续写（包内 `docs/examples/non-destructive-migration.md`）
 
 这些是当前保留的写作示例，不是实验结果；已有 Git 对象中的旧稿和评语可从历史读取，不另设版本文件。部分原始对象在环境回退后缺失，不能保证所有旧稿可恢复。
 
